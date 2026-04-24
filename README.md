@@ -1,4 +1,4 @@
-# AGCA-Net: Attention-based Convolutional Autoencoder for Intrusion Detection (base paper link : https://bit.ly/4vLIDpK)
+# AGCA-Net: Attention-based Convolutional Autoencoder for Anomaly Detection (base paper link : https://bit.ly/4vLIDpK)
 
 ## Project Overview
 
